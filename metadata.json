@@ -1,0 +1,6 @@
+{
+  "name": "Shia Islamic Library",
+  "description": "A comprehensive multilingual (Bangla, Arabic, English) Shia Islamic Android library featuring Duas, Ziyarat, Hadith, Ahkam with Marja selection, Books, Complete Quran, Prayer Times, Qibla, Tasbih, Islamic Calendar, and an Admin Dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
